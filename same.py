@@ -6,4 +6,4 @@ print("배가 고프다")
 
 print("집가고싶다")
 
-pritn("Me too")
+print("Me too")
